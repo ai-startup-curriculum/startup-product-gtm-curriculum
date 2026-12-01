@@ -117,7 +117,7 @@ Deliver `part-c-findings-memo.md`. The memo is the compressed decision artifact;
 ## Value-gap flag
 - Anchor price the pack will test at v1: ${single number}
 - Position relative to bands: {inside acceptable, above OPP, below PME, etc.}
-- Gap to Chapter 2 value ceiling (fill in from Exercise 02 when authored): {TBD or ratio}
+- Gap to Chapter 2 value ceiling (fill in from Exercise 02 when authored): {pending, or the computed ratio}
 
 ## Misreads I explicitly refuse
 - {list 3-5 specific claims you will NOT make off this sample — e.g., "the OPP is $8.00 to the dollar; N is too small for that"}
@@ -132,7 +132,7 @@ Compress ruthlessly. If the memo runs longer than one page, the discipline hasn'
 
 **C2 — Misreads self-audit (10 min).** Read the draft memo once as a skeptical board member who has never seen the sample. For every claim, ask: is the sample large enough to defend this to the precision I'm claiming? Every too-sharp claim moves into the "misreads I explicitly refuse" block, and the memo's claim is widened to a defensible range. Force the "misreads I refuse" list to at least 3 specific items — "I refuse to claim the OPP is a single dollar number; I refuse to extrapolate the enterprise cut off N=4; I refuse to call the Gabor-Granger peak a revenue forecast rather than a stated-intent peak." A memo without this list ships as over-claim ammunition the first time someone pastes it into a board update.
 
-**C3 — Refresh schedule + Exercise 02 handshake (5 min).** Name the refresh date (~12 months out — longer for enterprise segments where buying cycles are slow, shorter if the category is moving fast). Name the single anchor price Exercise 02's value-capture-ratio work will be tested against. Flag the Exercise-02 value-ceiling-vs-WTP-ceiling ratio as `TBD — fills in from Exercise 02` — this is the pointer the pricing pack will resolve in Chapter 2; the WTP memo does not close that loop by itself.
+**C3 — Refresh schedule + Exercise 02 handshake (5 min).** Name the refresh date (~12 months out — longer for enterprise segments where buying cycles are slow, shorter if the category is moving fast). Name the single anchor price Exercise 02's value-capture-ratio work will be tested against. Flag the Exercise-02 value-ceiling-vs-WTP-ceiling ratio as `pending — fills in from Exercise 02` — this is the pointer the pricing pack will resolve in Chapter 2; the WTP memo does not close that loop by itself.
 
 ## Starter guidance
 
@@ -159,8 +159,8 @@ Your submission is complete when:
 - [ ] Part B's Gabor-Granger analysis reports the demand curve, the revenue curve, the peak with a band, an anchoring cross-tab, and a stated-vs-real discount with an explicit % chosen.
 - [ ] Part B's per-segment cuts report at least one meaningful segmentation with per-segment PMC / PME / revenue-max, flagging any thin cut.
 - [ ] Part B's data-quality notes list the drop reasons and the drop count.
-- [ ] Part C is one page in the Chapter 6 pack shape, with sample block, PSM block, Gabor-Granger block, per-segment cuts, a value-gap flag placeholder for Exercise 02, an anchor-price-for-v1 stake, and the "misreads I refuse" list of at least 3 items.
-- [ ] Part C3 names the refresh date and flags the Exercise-02 value-ceiling-vs-WTP-ceiling ratio as `TBD` for downstream resolution.
+- [ ] Part C is one page in the Chapter 6 pack shape, with sample block, PSM block, Gabor-Granger block, per-segment cuts, a value-gap flag for Exercise 02 to resolve, an anchor-price-for-v1 stake, and the "misreads I refuse" list of at least 3 items.
+- [ ] Part C3 names the refresh date and flags the Exercise-02 value-ceiling-vs-WTP-ceiling ratio as `pending` for downstream resolution.
 - [ ] Any fielding you did not actually complete is labelled `simulated` at the top of Part B and the memo; simulation results are not reported as fielded findings.
 - [ ] Any factual claim (a benchmark rate, a competitor price, a category norm) that is not from your own data is flagged `<!-- needs-research: ... -->` rather than invented.
 
