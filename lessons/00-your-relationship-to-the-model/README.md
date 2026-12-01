@@ -48,6 +48,7 @@ Each row is a sibling org: what you hand them, what they hand you, and the role 
 ## Your ladder
 
 - **Before this role:** [Co-Founder / CTO](https://github.com/ai-startup-curriculum/cto-curriculum)
+- **Alongside it (same level):** [Founding Designer](https://github.com/ai-startup-curriculum/founding-designer-learning)
 - **After this role:** [Founding CPO / Head of Product](https://github.com/ai-startup-curriculum/cpo-curriculum)
 
 ## Scenario: One model upgrade, six orgs
